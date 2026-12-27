@@ -1,38 +1,38 @@
 [
   {
-    "id": "indirect-tax-edge",
-    "title": "Automated GST Reporting for Multinational Clients",
-    "category": "// PWC · TAX TECHNOLOGY",
+    "id": "automated-reporting",
+    "title": "Automated Reporting for Multinational Clients",
+    "category": "// PWC · TECHNOLOGY IMPLEMENTATION",
     "visual": "platform",
-    "description": "Configured and implemented PwC's Indirect Tax Edge reporting platform for multinational organisations. Set up the tax logic and data integrations, then supported client onboarding to streamline GST reporting and reduce manual effort."
+    "description": "Configured and implemented an automated reporting platform for multinational organisations. Set up the reporting logic and data integrations, then supported client onboarding to streamline reporting and reduce manual effort."
   },
   {
     "id": "alteryx-etl",
     "title": "ERP-to-Reporting Data Pipelines in Alteryx",
     "category": "// PWC · DATA TRANSFORMATION",
     "visual": "pipeline",
-    "description": "Transformed raw ERP and transactional data for 5+ clients into platform-ready datasets through end-to-end Alteryx ETL workflows, feeding automated indirect tax reporting."
+    "description": "Transformed raw ERP and transactional data for 5+ clients into platform-ready datasets through end-to-end Alteryx ETL workflows, feeding automated reporting."
   },
   {
     "id": "ai-workflows",
-    "title": "AI-Integrated Workflows for Tax Research",
+    "title": "AI-Integrated Workflows for Research & Analysis",
     "category": "// PWC · AI & AUTOMATION",
     "visual": "ai",
     "description": "Built AI-integrated workflows for the internal team that accelerate technical research, analysis and deliverable preparation across client engagements."
   },
   {
-    "id": "gst-governance",
-    "title": "GST Governance & Tax Control Frameworks",
-    "category": "// PWC · TAX GOVERNANCE",
+    "id": "governance-controls",
+    "title": "Governance & Control Frameworks",
+    "category": "// PWC · GOVERNANCE & RISK",
     "visual": "controls",
-    "description": "Assisted 7+ ATO Top 100 and Top 1,000 taxpayers to assess and strengthen their GST governance and tax control frameworks, supporting their readiness for ATO assurance reviews."
+    "description": "Assisted 7+ large corporate groups to assess and strengthen their tax governance and control frameworks, supporting their readiness for regulator reviews."
   },
   {
     "id": "ma-due-diligence",
-    "title": "GST Due Diligence on M&A Transactions",
+    "title": "Due Diligence on M&A Transactions",
     "category": "// PWC · DEALS",
     "visual": "diligence",
-    "description": "Performed GST due diligence for deal teams, reviewing target entities' transactions and compliance to identify and assess GST risk exposures."
+    "description": "Performed tax due diligence for deal teams, reviewing target entities' transactions and compliance to identify and assess risk exposures."
   },
   {
     "id": "giftpack-growth",

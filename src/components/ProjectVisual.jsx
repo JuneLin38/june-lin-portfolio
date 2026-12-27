@@ -27,11 +27,11 @@ const VISUALS = {
         </g>
       ))}
       <rect x="110" y="60" width="60" height="60" rx="12" className="v-accent" />
-      <Label x={140} y={87} className="v-on">Tax</Label>
+      <Label x={140} y={87} className="v-on">Report</Label>
       <Label x={140} y={102} className="v-on">logic</Label>
       <path d="M170 90h22" className="v-line" />
       <rect x="192" y="42" width="66" height="96" rx="8" className="v-box" />
-      <Label x={225} y={62}>Return</Label>
+      <Label x={225} y={62}>Output</Label>
       <path d="M202 76h46M202 90h46M202 104h30" className="v-rule" />
       <Check x={244} y={122} />
     </>
@@ -66,7 +66,7 @@ const VISUALS = {
       <path d="M200 66h46M200 80h46M200 94h32" className="v-rule" />
       <Check x={242} y={116} />
       <Label x={57} y={156}>Sources</Label>
-      <Label x={223} y={156}>Draft advice</Label>
+      <Label x={223} y={156}>Draft</Label>
     </>
   ),
   controls: (
@@ -89,7 +89,7 @@ const VISUALS = {
       ))}
       <path d="M210 118l28 28" className="v-handle" />
       <circle cx="184" cy="92" r="36" className="v-lens" />
-      <Label x={184} y={89}>GST</Label>
+      <Label x={184} y={89}>Deal</Label>
       <Label x={184} y={104}>risk</Label>
     </>
   ),

@@ -1,18 +1,5 @@
 [
   {
-    "id": "tax",
-    "title": "Tax Advisory",
-    "icon": "shield",
-    "skills": [
-      "GST law",
-      "Indirect tax advisory",
-      "Tax governance",
-      "Tax control frameworks",
-      "M&A GST due diligence",
-      "BAS preparation & review"
-    ]
-  },
-  {
     "id": "data",
     "title": "Data & Automation",
     "icon": "cpu",
@@ -30,21 +17,34 @@
     "icon": "sliders",
     "skills": [
       "Platform configuration",
-      "Tax logic setup",
+      "Reporting logic setup",
       "Data integration",
       "Client onboarding"
     ]
   },
   {
+    "id": "consulting",
+    "title": "Consulting & Deals",
+    "icon": "shield",
+    "skills": [
+      "M&A tax due diligence",
+      "Governance frameworks",
+      "Control frameworks",
+      "Risk assessment",
+      "Technical analysis"
+    ]
+  },
+  {
     "id": "finance",
-    "title": "Accounting & Finance Tools",
+    "title": "Finance & Accounting",
     "icon": "terminal",
     "skills": [
+      "Financial audit",
+      "Budgeting",
       "Microsoft Excel",
-      "Xero",
-      "Class",
       "PowerPoint",
-      "Word"
+      "Xero",
+      "Class"
     ]
   },
   {

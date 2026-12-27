@@ -2,17 +2,17 @@
   "$schema": "./schema/personal.schema.json",
   "name": "June Lin",
   "initials": "JL",
-  "title": "Indirect Tax Consultant",
+  "title": "Finance & Data Consultant",
   "resumeUrl": "./assets/June-Lin-Resume.pdf",
   "email": {
     "user": "june0509",
     "domain": "gmail.com"
   },
   "location": "Brisbane, Australia",
-  "availability": "BRISBANE • INDIRECT TAX AT PWC",
+  "availability": "BRISBANE • CONSULTANT AT PWC",
   "bioParagraphs": [
-    "Indirect tax consultant at PwC, advising ASX-listed and multinational groups, including ATO Top 100 and Top 1,000 taxpayers, on GST law, tax governance and controls.",
-    "I work where tax meets technology: turning raw ERP data into clean, report-ready datasets with Alteryx, setting up automated GST reporting for multinational clients, and building AI-integrated workflows that speed up my team's research and analysis.",
+    "Consultant at PwC with a finance background, working with ASX-listed and multinational groups on data, technology implementation, governance and deals.",
+    "I turn complex data into something people can use: transforming raw ERP data into clean, report-ready datasets with Alteryx, setting up automated reporting for multinational clients, and building AI-integrated workflows that speed up my team's research and analysis.",
     "Before PwC I worked in audit, accounting and start-up operations across Australia and Taiwan, pitched products at CES in Las Vegas, and co-founded a coffee company as its CFO."
   ],
   "socialLinks": {
@@ -21,7 +21,7 @@
   "currently": [
     {
       "id": "pwc",
-      "role": "Consultant, Indirect Tax — PwC Australia",
+      "role": "Consultant — PwC Australia",
       "location": "Brisbane | Jul 2024 – Present"
     },
     {
@@ -32,16 +32,16 @@
   ],
   "stats": [
     {
-      "id": "years-tax",
+      "id": "years-consulting",
       "number": 2,
       "suffix": "+",
-      "label": "Years in Indirect Tax"
+      "label": "Years in Consulting"
     },
     {
-      "id": "ato-taxpayers",
+      "id": "large-corporates",
       "number": 7,
       "suffix": "+",
-      "label": "ATO Top Taxpayers Assisted"
+      "label": "Large Corporates Assisted"
     }
   ]
 }

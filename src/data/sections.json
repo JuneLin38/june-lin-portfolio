@@ -9,19 +9,19 @@
   },
   "projects": {
     "label": "PROJECTS",
-    "title": "Tax & Technology",
-    "subtitle": "Automated GST reporting, data pipelines, AI-integrated workflows, tax governance and deals work, plus the start-up projects that came before them.",
+    "title": "Data & Technology",
+    "subtitle": "Automated reporting, data pipelines, AI-integrated workflows, governance and deals work, plus the start-up projects that came before them.",
     "sourceCodeLabel": "Source Code"
   },
   "skills": {
     "label": "EXPERTISE",
     "title": "Capabilities & Tools",
-    "subtitle": "From GST law and tax governance to data transformation, platform implementation and automation."
+    "subtitle": "From data transformation and automation to platform implementation, due diligence and finance."
   },
   "timeline": {
     "label": "EXPERIENCES",
     "title": "Experience & Education",
-    "subtitle": "Indirect tax at PwC, a grounding in audit and accounting, and start-up experience across Taiwan, the United States and Australia.",
+    "subtitle": "Consulting at PwC, a grounding in audit and accounting, and start-up experience across Taiwan, the United States and Australia.",
     "experienceHeading": "// Professional Experience",
     "educationHeading": "// Education",
     "activitiesHeading": "// Leadership & Activities"
