@@ -76,7 +76,8 @@ try {
   const assertions = [
     ['root is not empty', html.length > 1000],
     ['renders the name', text.includes(data.personalData.name)],
-    ['renders derived section numbering', text.includes('// 02. PROJECTS')],
+    ['renders derived section numbering', data.navigationData.sections.every((s, i) =>
+      text.includes(`// ${String(i + 1).padStart(2, '0')}. ${data.sectionsData[s.id].label}`))],
     ['renders the last section number', text.includes('// 05. CONTACT')],
     ['omits the Source Code button when a project has no link',
       dom.window.document.querySelectorAll('.project-link').length === data.projectsData.filter((p) => p.link).length],

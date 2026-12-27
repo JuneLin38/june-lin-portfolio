@@ -7,6 +7,11 @@
       "component": "Hero"
     },
     {
+      "id": "timeline",
+      "label": "Experience",
+      "component": "Timeline"
+    },
+    {
       "id": "projects",
       "label": "Projects",
       "component": "Projects"
@@ -15,11 +20,6 @@
       "id": "skills",
       "label": "Skills",
       "component": "Skills"
-    },
-    {
-      "id": "timeline",
-      "label": "Experience",
-      "component": "Timeline"
     },
     {
       "id": "contact",
