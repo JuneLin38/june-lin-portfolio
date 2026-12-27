@@ -1,0 +1,57 @@
+[
+  {
+    "id": "pwc-2024",
+    "role": "Consultant, Indirect Tax",
+    "org": "PricewaterhouseCoopers (PwC)",
+    "duration": "Jul 2024 — Present",
+    "location": "Brisbane, Australia",
+    "bullets": [
+      "Advise ASX-listed and multinational clients on the application of GST law, preparing technical analyses and advice on complex transactions across multiple industries.",
+      "Assisted 7+ ATO Top 100 and Top 1,000 taxpayers to assess and strengthen GST governance and tax control frameworks ahead of ATO assurance reviews.",
+      "Deliver the data and technology side of indirect tax: Alteryx ETL workflows, Indirect Tax Edge implementations and AI-integrated workflows for the internal team.",
+      "Perform GST due diligence on M&A transactions, and prepare and review BAS and GST calculations."
+    ]
+  },
+  {
+    "id": "findex-2023",
+    "role": "Trainee / Graduate Auditor",
+    "org": "Findex",
+    "duration": "Oct 2023 — Mar 2024",
+    "location": "Gold Coast, Australia",
+    "bullets": [
+      "Executed financial audit procedures, including transaction testing, working paper preparation and documentation of findings in line with auditing standards."
+    ]
+  },
+  {
+    "id": "arabon-2022",
+    "role": "Undergraduate Accountant",
+    "org": "Arabon Accountants",
+    "duration": "Oct 2022 — Jun 2023",
+    "location": "Brisbane, Australia",
+    "bullets": [
+      "Managed bookkeeping and BAS reconciliations in Xero, and reconciled SMSF accounts in Class."
+    ]
+  },
+  {
+    "id": "giftpack-2021",
+    "role": "Business Analyst / Operations Specialist Intern",
+    "org": "Giftpack Inc.",
+    "duration": "Dec 2021 — Feb 2023",
+    "location": "Taipei, Taiwan | San Francisco, USA",
+    "bullets": [
+      "Lifted cold email performance by 30% through pipeline development, campaign optimisation and client database analysis.",
+      "Represented the company at CES 2022 and 2023 (Las Vegas) and Computex Taipei 2022, pitching products to industry partners.",
+      "Developed SOPs for customer order and account management, streamlining operations."
+    ]
+  },
+  {
+    "id": "refresh-2021",
+    "role": "Co-Founder & CFO",
+    "org": "ReFresh Coffee Co., Ltd",
+    "duration": "Jan 2021 — Jun 2021",
+    "location": "Taichung, Taiwan",
+    "bullets": [
+      "Secured NT$100,000 in funding from the Ministry of Education and Feng Chia University entrepreneurship program; managed budgeting and financial records."
+    ]
+  }
+]

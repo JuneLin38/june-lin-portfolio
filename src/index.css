@@ -1,0 +1,546 @@
+/* --- Custom Variables & Theme Tokens --- */
+:root {
+  interpolate-size: allow-keywords;
+  color-scheme: light dark;
+  scrollbar-color: rgba(100, 110, 120, 0.25) transparent;
+  scrollbar-width: thin;
+
+  /* Light Mode (Option A - iOS Liquid Glass) */
+  --bg-canvas: #F5F7FA;
+  --text-primary: #0B0F19;
+  --text-secondary: #333C4E;
+  
+  /* Accents are measured against the *composited* backdrop — the graded photo
+     under whichever glass layer is thinnest — not against --bg-canvas. The
+     backdrop bottoms out around #B7B7B6, so a mid-luminance indigo cannot
+     reach 4.5:1 on it; indigo-800 is the lightest shade that does.
+     See scripts/check-contrast.mjs. */
+  --accent-color: #3730A3; /* indigo-800 */
+  --accent-foreground: #FFFFFF; /* text placed on --accent-color; flips in dark */
+  --accent-color-hover: #312E81;
+  --accent-color-rgb: 55, 48, 163;
+  --accent-teal: #134E4A; /* teal-900; used as 14px label text, so needs AA */
+  --accent-teal-rgb: 19, 78, 74;
+
+  /* iOS-Style Frosted Glass Tokens (More transparent for background visibility) */
+  --card-bg: rgba(255, 255, 255, 0.28);
+  --card-bg-hover: rgba(255, 255, 255, 0.38);
+  --card-border: 1px solid rgba(100, 110, 120, 0.16);
+  --glass-bg: rgba(255, 255, 255, 0.18);
+  --glass-border: 1px solid rgba(100, 110, 120, 0.12);
+  --nav-bg: rgba(255, 255, 255, 0.22);
+  
+  /* Spacing Scale Tokens */
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 20px;
+  --space-xl: 24px;
+  --space-2xl: 32px;
+  --space-3xl: 48px;
+  --space-4xl: 64px;
+  --space-5xl: 112px;
+ 
+  /* Typographic Scale Tokens */
+  --font-size-3xs: 12px; /* footer / legal only — below this fails readability */
+  --font-size-2xs: 14px;
+  --font-size-xs: 15px;
+  --font-size-sm: 16px;
+  --font-size-base: 18px;
+  --font-size-md: 22px;
+  --font-size-lg: 25px;
+  --font-size-xl: 29px;
+  --font-size-2xl: 34px;
+  --font-size-3xl: 42px;
+  --font-size-4xl: 52px;
+  --font-size-5xl: 76px;
+ 
+  /* Radii Scale */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 1rem;
+  --radius-full: 999px;
+  
+  /* Shadow System (Liquid Glass Spec) */
+  --shadow-glass: 0 4px 12px rgba(15, 23, 42, 0.03);
+  --shadow-elevated: 0 6px 20px rgba(15, 23, 42, 0.06);
+  --shadow-strong: 0 12px 28px rgba(15, 23, 42, 0.1);
+  
+  --card-shadow: var(--shadow-elevated), inset 0 1px 1px 0 rgba(255, 255, 255, 0.45);
+  --card-shadow-hover: var(--shadow-strong), inset 0 1px 1.5px 0 rgba(255, 255, 255, 0.55);
+  --backdrop-filter: blur(12px) saturate(190%);
+  
+  --card-overlay-gradient: linear-gradient(to right, #FFFFFF 35%, rgba(255, 255, 255, 0.65) 60%, transparent 100%), linear-gradient(to bottom, #FFFFFF 15%, transparent 60%);
+  --hero-fade-rgb: 255, 255, 255;
+  
+  --glass-highlight: rgba(55, 48, 163, 0.04);
+  --divider-color: rgba(15, 23, 42, 0.05);
+  --code-bg: rgba(15, 23, 42, 0.03);
+  
+  --font-heading: 'Archivo', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'Fira Code', SFMono-Regular, Consolas, monospace;
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-apple-spring: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-apple-active: cubic-bezier(0.2, 0, 0, 1);
+
+  /* Status colours. Semantic, not part of the theme palette, so they are
+     identical in both themes — a green availability dot must read as green. */
+  --status-online: #22C55E;
+  --traffic-red: #EF4444;
+  --traffic-amber: #F59E0B;
+  --traffic-green: #10B981;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Dark Mode (Terminal Green + Tactical Dark) */
+  --bg-canvas: #0A0D14;
+  --text-primary: #FFFFFF;
+  /* The dark backdrop tops out around #353331, so every non-white token here
+     sits a shade lighter than its light-theme counterpart would suggest. */
+  --text-secondary: #C3CAD5;
+
+  --accent-color: #C7D2FE; /* indigo-200 */
+  /* The light accent needs dark text on it: white would be 1.35:1. */
+  --accent-foreground: #0A0D14;
+  --accent-color-hover: #A5B4FC;
+  --accent-teal: #5EEAD4; /* teal-300 */
+  --accent-color-rgb: 199, 210, 254;
+  --accent-teal-rgb: 94, 234, 212;
+
+  /* iOS-Style Frosted Glass Tokens (More transparent for background visibility) */
+  --card-bg: rgba(255, 255, 255, 0.08);
+  --card-bg-hover: rgba(255, 255, 255, 0.14);
+  --card-border: 1px solid rgba(255, 255, 255, 0.15);
+  --glass-bg: rgba(255, 255, 255, 0.04);
+  --glass-border: 1px solid rgba(255, 255, 255, 0.10);
+  --nav-bg: rgba(10, 12, 16, 0.45);
+  
+  /* Shadow System (Liquid Glass Spec) */
+  --shadow-glass: 0 4px 12px rgba(0, 0, 0, 0.15);
+  --shadow-elevated: 0 8px 24px rgba(0, 0, 0, 0.3);
+  --shadow-strong: 0 14px 32px rgba(0, 0, 0, 0.45);
+  
+  --card-shadow: var(--shadow-elevated), inset 0 1px 0.5px 0 rgba(255, 255, 255, 0.07);
+  --card-shadow-hover: var(--shadow-strong), inset 0 1px 1px 0 rgba(255, 255, 255, 0.1);
+  scrollbar-color: rgba(255, 255, 255, 0.3) transparent;
+  
+  --card-overlay-gradient: linear-gradient(to right, #0A0D14 35%, rgba(10, 13, 20, 0.65) 60%, transparent 100%), linear-gradient(to bottom, #0A0D14 15%, transparent 60%);
+  --hero-fade-rgb: 10, 13, 20;
+  
+  --glass-highlight: rgba(199, 210, 254, 0.08);
+  --divider-color: rgba(255, 255, 255, 0.08);
+  --code-bg: rgba(255, 255, 255, 0.06);
+}
+
+/* Accessibility Focus Indicator */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent-teal);
+  outline-offset: 4px;
+}
+
+/* Accessibility Skip-To-Content Link */
+.skip-link {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  background: var(--accent-color);
+  color: var(--accent-foreground);
+  padding: 8px 16px;
+  border-radius: var(--radius-md);
+  z-index: 2000;
+  /* Slide with transform, not `top` — animating `top` triggers layout on the
+     one interaction a keyboard user hits first. */
+  transform: translateY(-200%);
+  transition: transform 0.2s var(--ease-out-expo);
+  font-weight: 600;
+  text-decoration: none;
+  font-family: var(--font-heading);
+}
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+/* --- Base Layout --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  tab-size: 4;
+  font-feature-settings: normal;
+  font-variation-settings: normal;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: clip;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-canvas);
+  /* No scrim. The backdrop is pre-graded per theme by scripts/build-backdrops.mjs,
+     which compresses the photo's luminance into a range dark text can sit on and
+     then restores its chroma. A flat overlay can only do the compression half,
+     so it costs the same contrast and throws the colour away. */
+  background-image: url('/assets/backdrop-light.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: var(--text-primary);
+  line-height: 1.8;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+[data-theme="dark"] body {
+  background-image: url('/assets/backdrop-dark.webp');
+}
+
+.app-wrapper {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Base Spacing Container */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+main {
+  flex-grow: 1;
+  margin-top: 100px; /* Header offset on mobile */
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+section {
+  scroll-margin-top: 100px; /* Mobile scroll spacing */
+}
+
+/* Desktop Left Sidebar Layout Adjustments */
+@media (min-width: 1024px) {
+  .app-wrapper {
+    padding-left: 280px; /* Room for the left sidebar */
+  }
+  
+  .container {
+    /* 1240 + the 280px sidebar puts the outer layout at 1520px. At 1340 it was
+       1620px, past the 1200–1440 range a full-width layout normally sits in:
+       the sidebar already supplies the left gutter, so a content column sized
+       as if it were centred on its own reads as sprawl. */
+    max-width: 1240px;
+  }
+  
+  main {
+    margin: 48px auto; /* Centered in the right scrollable region */
+    gap: 96px; /* Vertical gap between stacked sections */
+    width: 100%;
+  }
+
+  section {
+    scroll-margin-top: 48px; /* Desktop scroll spacing matching margin-top */
+  }
+}
+
+/* --- Typography (Standardized Scale) --- */
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: var(--font-size-5xl);
+  line-height: 1.15;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+h2 {
+  font-size: var(--font-size-4xl);
+  line-height: 1.25;
+  letter-spacing: -0.03em;
+}
+
+h3 {
+  font-size: var(--font-size-2xl);
+  line-height: 1.4;
+}
+
+p {
+  font-size: var(--font-size-md);
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+p, li {
+  text-wrap: pretty;
+}
+
+/* Engineering-style prefix section labels */
+.section-label {
+  font-family: var(--font-mono);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  color: var(--accent-color);
+  text-transform: uppercase;
+  margin-bottom: 6px;
+  letter-spacing: 0.08em;
+  display: block;
+}
+
+/* Style for Left Border Category Header */
+h2.section-title {
+  position: relative;
+  padding-left: 16px;
+  margin-bottom: 8px;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+}
+
+h2.section-title::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 6px;
+  bottom: 6px;
+  width: 4px;
+  background-color: var(--accent-color);
+  border-radius: 2px;
+  transition: background-color 0.3s ease;
+}
+
+.section-subtitle {
+  font-size: var(--font-size-base);
+  color: var(--text-secondary);
+  margin-top: 12px;
+  line-height: 1.65;
+  max-width: 680px; /* Optimal reading measure (~75 chars) */
+}
+
+/* One owner for the gap under a heading block. The subtitle used to carry its
+   own 40px bottom margin, so a section with a subtitle sat 72px above its
+   content and one without sat 32px — the rhythm changed depending on whether
+   a JSON field happened to be filled in. */
+.section-header {
+  margin-bottom: 48px;
+}
+
+/* Centered variant, used by the Timeline section. */
+.section-header--centered {
+  text-align: center;
+}
+
+.section-header--centered .section-title {
+  display: inline-block;
+}
+
+.section-header--centered .section-subtitle {
+  margin-inline: auto;
+}
+
+/* --- Interactive Elements --- */
+a, button {
+  transition: color 0.2s var(--ease-out-expo), background-color 0.2s var(--ease-out-expo),
+    border-color 0.2s var(--ease-out-expo), opacity 0.2s var(--ease-out-expo),
+    transform 0.2s var(--ease-out-expo);
+}
+
+
+/* Base Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 24px;
+  font-family: var(--font-body);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  border-radius: var(--radius-lg);
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  height: 44px; /* Minimum target touch size */
+  transition: transform 0.25s var(--ease-out-expo), background 0.25s var(--ease-out-expo),
+    background-color 0.25s var(--ease-out-expo), border-color 0.25s var(--ease-out-expo),
+    box-shadow 0.25s var(--ease-out-expo), filter 0.25s var(--ease-out-expo),
+    opacity 0.25s var(--ease-out-expo);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, rgba(var(--accent-color-rgb), 0.8) 0%, rgba(var(--accent-teal-rgb), 0.8) 100%);
+  backdrop-filter: var(--backdrop-filter);
+  -webkit-backdrop-filter: var(--backdrop-filter);
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: var(--shadow-glass);
+}
+
+@media (hover: hover) {
+  .btn-primary:hover {
+    background: linear-gradient(135deg, var(--accent-color-hover) 0%, var(--accent-teal) 100%);
+    transform: scale(1.005) translateY(-2px);
+    box-shadow: var(--card-shadow-hover);
+  }
+}
+
+.btn-primary:active {
+  transform: scale(0.965) translateY(0);
+  transition: transform 80ms var(--ease-apple-active), filter 80ms var(--ease-apple-active), opacity 80ms var(--ease-apple-active);
+  filter: brightness(0.94);
+  opacity: 0.92;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.btn-secondary {
+  background-color: var(--card-bg);
+  backdrop-filter: var(--backdrop-filter);
+  -webkit-backdrop-filter: var(--backdrop-filter);
+  color: var(--text-primary);
+  border: var(--card-border);
+  box-shadow: var(--shadow-glass);
+}
+
+@media (hover: hover) {
+  .btn-secondary:hover {
+    background-color: var(--card-bg-hover);
+    transform: scale(1.005) translateY(-2px);
+    box-shadow: var(--card-shadow-hover);
+  }
+}
+
+.btn-secondary:active {
+  transform: scale(0.965) translateY(0);
+  transition: transform 80ms var(--ease-apple-active), filter 80ms var(--ease-apple-active), opacity 80ms var(--ease-apple-active);
+  filter: brightness(0.94);
+  opacity: 0.92;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 768px) {
+  main {
+    margin-top: 120px;
+    gap: 60px;
+  }
+  
+  h1 {
+    font-size: var(--font-size-3xl);
+  }
+
+  h2 {
+    font-size: var(--font-size-xl);
+  }
+}
+
+/* Prefers Reduced Motion support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-delay: -1ms !important;
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    background-attachment: initial !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0s !important;
+    transition-delay: 0s !important;
+  }
+}
+
+/* --- Custom Scrollbar ("Rolling Bar") --- */
+/* Legacy fallback for browsers without scrollbar-color support */
+@supports not (scrollbar-color: auto) {
+  :root {
+    scrollbar-width: auto;
+  }
+
+  /* Desktop Scrollbars */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background-color: rgba(100, 110, 120, 0.15);
+    border-radius: var(--radius-full);
+    border: 2px solid transparent;
+    background-clip: padding-box;
+  }
+
+  @media (hover: hover) {
+    ::-webkit-scrollbar-thumb:hover {
+      background-color: var(--accent-teal);
+    }
+  }
+
+  /* Mobile/Phone Scrollbars (Thin & unobtrusive) */
+  @media (max-width: 768px) {
+    ::-webkit-scrollbar {
+      width: 4px;
+      height: 4px;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background-color: rgba(100, 110, 120, 0.15);
+      border: none;
+      border-radius: var(--radius-full);
+      background-clip: normal;
+    }
+  }
+}
+
+/* Dark Mode Primary Button Override */
+[data-theme="dark"] .btn-primary {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #FFFFFF;
+  backdrop-filter: var(--backdrop-filter);
+  -webkit-backdrop-filter: var(--backdrop-filter);
+}
+
+@media (hover: hover) {
+  [data-theme="dark"] .btn-primary:hover {
+    background: rgba(255, 255, 255, 0.16);
+    border-color: rgba(255, 255, 255, 0.3);
+    box-shadow: var(--card-shadow-hover);
+  }
+}
+
+/* .container's margin shorthand outranks the bare `main` rule, so the space
+   for the fixed top bar has to be set at matching specificity. */
+@media (max-width: 1023px) {
+  main.container {
+    margin-top: 96px;
+  }
+}

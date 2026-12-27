@@ -1,0 +1,51 @@
+[
+  {
+    "id": "indirect-tax-edge",
+    "title": "Automated GST Reporting for Multinational Clients",
+    "category": "// PWC · TAX TECHNOLOGY",
+    "visual": "platform",
+    "description": "Configured and implemented PwC's Indirect Tax Edge reporting platform for multinational organisations. Set up the tax logic and data integrations, then supported client onboarding to streamline GST reporting and reduce manual effort."
+  },
+  {
+    "id": "alteryx-etl",
+    "title": "ERP-to-Reporting Data Pipelines in Alteryx",
+    "category": "// PWC · DATA TRANSFORMATION",
+    "visual": "pipeline",
+    "description": "Transformed raw ERP and transactional data for 5+ clients into platform-ready datasets through end-to-end Alteryx ETL workflows, feeding automated indirect tax reporting."
+  },
+  {
+    "id": "ai-workflows",
+    "title": "AI-Integrated Workflows for Tax Research",
+    "category": "// PWC · AI & AUTOMATION",
+    "visual": "ai",
+    "description": "Built AI-integrated workflows for the internal team that accelerate technical research, analysis and deliverable preparation across client engagements."
+  },
+  {
+    "id": "gst-governance",
+    "title": "GST Governance & Tax Control Frameworks",
+    "category": "// PWC · TAX GOVERNANCE",
+    "visual": "controls",
+    "description": "Assisted 7+ ATO Top 100 and Top 1,000 taxpayers to assess and strengthen their GST governance and tax control frameworks, supporting their readiness for ATO assurance reviews."
+  },
+  {
+    "id": "ma-due-diligence",
+    "title": "GST Due Diligence on M&A Transactions",
+    "category": "// PWC · DEALS",
+    "visual": "diligence",
+    "description": "Performed GST due diligence for deal teams, reviewing target entities' transactions and compliance to identify and assess GST risk exposures."
+  },
+  {
+    "id": "giftpack-growth",
+    "title": "Outreach Growth & Global Product Launches",
+    "category": "// GIFTPACK · GROWTH & OPERATIONS",
+    "visual": "growth",
+    "description": "Lifted cold email performance by 30% through pipeline development, campaign optimisation and client database analysis. Pitched products to industry partners at CES 2022 and 2023 and Computex Taipei 2022."
+  },
+  {
+    "id": "refresh-coffee",
+    "title": "Co-Founding ReFresh Coffee",
+    "category": "// REFRESH COFFEE CO. · CO-FOUNDER & CFO",
+    "visual": "coffee",
+    "description": "Secured NT$100,000 in funding from the Ministry of Education and Feng Chia University's entrepreneurship program, and managed the company's budgeting and financial records."
+  }
+]

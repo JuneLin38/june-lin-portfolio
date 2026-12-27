@@ -1,0 +1,28 @@
+.project-visual {
+  background: linear-gradient(150deg, rgba(var(--accent-color-rgb), 0.12), rgba(var(--accent-teal-rgb), 0.12));
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.project-visual text {
+  fill: var(--text-primary);
+  font: 600 12px var(--font-body);
+}
+
+.project-visual .v-on { fill: var(--accent-foreground); }
+.project-visual .v-mid { font-size: 16px; font-weight: 700; }
+.project-visual .v-big { font: 800 24px var(--font-heading); }
+
+.v-accent { fill: var(--accent-color); }
+.v-teal { fill: var(--accent-teal); }
+.v-muted { fill: rgba(var(--accent-color-rgb), 0.32); }
+.v-spark { fill: var(--accent-foreground); }
+.v-box { fill: var(--card-bg-hover); stroke: rgba(var(--accent-color-rgb), 0.45); stroke-width: 1.5; }
+.v-solid { fill: var(--bg-canvas); }
+.v-line { stroke: var(--accent-color); stroke-width: 2; }
+.v-rule { stroke: rgba(var(--accent-color-rgb), 0.35); stroke-width: 2; }
+.v-lens { fill: var(--bg-canvas); stroke: var(--accent-teal); stroke-width: 5; }
+.v-hollow { fill: none; stroke: var(--accent-color); }
+.v-handle { stroke: var(--accent-teal); stroke-width: 9; }
+.v-tick, .v-icon { stroke: var(--accent-foreground); stroke-width: 2; }

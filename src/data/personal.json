@@ -1,0 +1,48 @@
+{
+  "$schema": "./schema/personal.schema.json",
+  "name": "June Lin",
+  "initials": "JL",
+  "title": "Indirect Tax Consultant",
+  "resumeUrl": "./assets/June-Lin-Resume.pdf",
+  "email": {
+    "user": "june0509",
+    "domain": "gmail.com"
+  },
+  "location": "Brisbane, Australia",
+  "availability": "BRISBANE • INDIRECT TAX AT PWC",
+  "availabilityDetail": "Consultant, Indirect Tax · PwC Australia",
+  "bioParagraphs": [
+    "Indirect tax consultant at PwC, advising ASX-listed and multinational groups, including ATO Top 100 and Top 1,000 taxpayers, on GST law, tax governance and controls.",
+    "I work where tax meets technology: turning raw ERP data into clean, report-ready datasets with Alteryx, setting up automated GST reporting for multinational clients, and building AI-integrated workflows that speed up my team's research and analysis.",
+    "Before PwC I worked in audit, accounting and start-up operations across Australia and Taiwan, pitched products at CES in Las Vegas, and co-founded a coffee company as its CFO."
+  ],
+  "socialLinks": {
+    "linkedin": "https://www.linkedin.com/in/june-lin-8b7792207"
+  },
+  "currently": [
+    {
+      "id": "pwc",
+      "role": "Consultant, Indirect Tax — PwC Australia",
+      "location": "Brisbane | Jul 2024 – Present"
+    },
+    {
+      "id": "cpa",
+      "role": "CPA Program — CPA Australia",
+      "location": "In progress"
+    }
+  ],
+  "stats": [
+    {
+      "id": "years-tax",
+      "number": 2,
+      "suffix": "+",
+      "label": "Years in Indirect Tax"
+    },
+    {
+      "id": "ato-taxpayers",
+      "number": 7,
+      "suffix": "+",
+      "label": "ATO Top Taxpayers Assisted"
+    }
+  ]
+}

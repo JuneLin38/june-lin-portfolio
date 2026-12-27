@@ -1,0 +1,60 @@
+[
+  {
+    "id": "tax",
+    "title": "Tax Advisory",
+    "icon": "shield",
+    "skills": [
+      "GST law",
+      "Indirect tax advisory",
+      "Tax governance",
+      "Tax control frameworks",
+      "M&A GST due diligence",
+      "BAS preparation & review"
+    ]
+  },
+  {
+    "id": "data",
+    "title": "Data & Automation",
+    "icon": "cpu",
+    "skills": [
+      "Alteryx",
+      "ETL",
+      "Data transformation",
+      "Process automation",
+      "AI-integrated workflows"
+    ]
+  },
+  {
+    "id": "systems",
+    "title": "Systems Implementation",
+    "icon": "sliders",
+    "skills": [
+      "Platform configuration",
+      "Tax logic setup",
+      "Data integration",
+      "Client onboarding"
+    ]
+  },
+  {
+    "id": "finance",
+    "title": "Accounting & Finance Tools",
+    "icon": "terminal",
+    "skills": [
+      "Microsoft Excel",
+      "Xero",
+      "Class",
+      "PowerPoint",
+      "Word"
+    ]
+  },
+  {
+    "id": "credentials",
+    "title": "Credentials & Languages",
+    "icon": "git-branch",
+    "skills": [
+      "CPA Australia (in progress)",
+      "English",
+      "Mandarin Chinese"
+    ]
+  }
+]

@@ -1,0 +1,85 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Personal",
+  "description": "Identity, contact details, bio, and headline statistics.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "title",
+    "initials",
+    "resumeUrl",
+    "email",
+    "location",
+    "availability",
+    "availabilityDetail",
+    "bioParagraphs",
+    "socialLinks",
+    "currently",
+    "stats"
+  ],
+  "properties": {
+    "$schema": { "type": "string" },
+    "name": { "type": "string", "minLength": 1 },
+    "title": { "type": "string", "minLength": 1 },
+    "initials": { "type": "string", "minLength": 1, "maxLength": 3, "description": "Monogram shown wherever a photo is not set." },
+    "photo": { "type": "string", "pattern": "^\\./assets/.+\\.webp$" },
+    "resumeUrl": { "type": "string", "pattern": "^\\./assets/" },
+    "email": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["user", "domain"],
+      "description": "Split into parts and joined at runtime so the address is not a literal in the HTML source.",
+      "properties": {
+        "user": { "type": "string", "minLength": 1 },
+        "domain": { "type": "string", "minLength": 3 }
+      }
+    },
+    "location": { "type": "string", "minLength": 1 },
+    "availability": { "type": "string", "minLength": 1 },
+    "availabilityDetail": { "type": "string", "minLength": 1 },
+    "bioParagraphs": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "socialLinks": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["linkedin"],
+      "properties": {
+        "github": { "type": "string", "format": "uri" },
+        "linkedin": { "type": "string", "format": "uri" }
+      }
+    },
+    "currently": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "role", "location"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "role": { "type": "string", "minLength": 1 },
+          "location": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "stats": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "number", "label"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "number": { "type": "integer", "minimum": 0 },
+          "suffix": { "type": "string" },
+          "label": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

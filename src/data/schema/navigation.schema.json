@@ -1,0 +1,36 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Navigation",
+  "description": "Single source of truth for which sections exist, in what order, and under what label. App.jsx renders from this list; section numbering, nav links, and footer links are all derived from it.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["sections", "brandName", "skipLinkText", "footerTagline"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "sections": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "label", "component"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$",
+            "description": "DOM id of the <section>, also the anchor target."
+          },
+          "label": { "type": "string", "minLength": 1 },
+          "component": {
+            "type": "string",
+            "enum": ["Hero", "Projects", "Skills", "Timeline", "Contact"],
+            "description": "Must match a key in SECTION_COMPONENTS in App.jsx."
+          }
+        }
+      }
+    },
+    "brandName": { "type": "string", "minLength": 1 },
+    "skipLinkText": { "type": "string", "minLength": 1 },
+    "footerTagline": { "type": "string", "minLength": 1 }
+  }
+}

@@ -1,0 +1,47 @@
+/* --- Scroll Reveal System ---
+ *
+ * Replaces framer-motion. A container carries `.reveal-group`; its animated
+ * descendants carry `.reveal-item`. When useInView adds `.is-visible` to the
+ * container, every item transitions in, staggered by `--reveal-index`.
+ *
+ * Only `opacity` and `transform` animate, so the whole reveal stays on the
+ * compositor and never triggers layout.
+ *
+ * Per-item tuning (set on the group or the item):
+ *   --reveal-y        travel distance          default 20px
+ *   --reveal-scale    starting scale           default 1
+ *   --reveal-duration transition duration      default 500ms
+ *   --reveal-stagger  delay step per index     default 100ms
+ *   --reveal-offset   delay before the group   default 0ms
+ */
+
+.reveal-item {
+  opacity: 0;
+  transform: translate3d(0, var(--reveal-y, 20px), 0) scale(var(--reveal-scale, 1));
+  transition:
+    opacity var(--reveal-duration, 500ms) var(--ease-out-expo),
+    transform var(--reveal-duration, 500ms) var(--ease-out-expo);
+  transition-delay: calc(var(--reveal-offset, 0ms) + var(--reveal-index, 0) * var(--reveal-stagger, 100ms));
+}
+
+.reveal-group.is-visible .reveal-item {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+/* Distance presets, matching the previous motion design per section. */
+.reveal-group--subtle { --reveal-y: 15px; --reveal-stagger: 100ms; --reveal-offset: 100ms; }
+.reveal-group--card   { --reveal-y: 30px; --reveal-stagger: 150ms; --reveal-duration: 600ms; }
+.reveal-group--tile   { --reveal-y: 10px; --reveal-scale: 0.98; --reveal-duration: 400ms; }
+.reveal-group--list   { --reveal-y: 20px; --reveal-stagger: 150ms; }
+
+/* Reduced motion: useInView marks the group visible immediately and the global
+ * override in index.css zeroes the transitions, so items render in their final
+ * state with no movement. This rule guarantees the end state even if a group
+ * never receives `.is-visible`. */
+@media (prefers-reduced-motion: reduce) {
+  .reveal-item {
+    opacity: 1;
+    transform: none;
+  }
+}

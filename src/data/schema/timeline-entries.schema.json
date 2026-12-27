@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Timeline entries",
+  "description": "Shared shape for experience.json, education.json and activities.json. Rendered newest first, in array order.",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "role", "org", "duration", "location", "bullets"],
+    "properties": {
+      "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+      "role": { "type": "string", "minLength": 1 },
+      "org": { "type": "string", "minLength": 1 },
+      "duration": { "type": "string", "minLength": 1 },
+      "location": { "type": "string", "minLength": 1 },
+      "logo": {
+        "type": "string",
+        "pattern": "^\\./assets/logos/.+\\.webp$",
+        "description": "Optional institution/company logo image asset."
+      },
+      "logoInvertDark": {
+        "type": "boolean",
+        "description": "Optional flag to invert dark monochrome logos to white in dark mode."
+      },
+      "bullets": {
+        "type": "array",
+        "minItems": 1,
+        "items": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

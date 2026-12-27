@@ -1,0 +1,33 @@
+{
+  "$schema": "./schema/navigation.schema.json",
+  "sections": [
+    {
+      "id": "about",
+      "label": "About",
+      "component": "Hero"
+    },
+    {
+      "id": "projects",
+      "label": "Projects",
+      "component": "Projects"
+    },
+    {
+      "id": "skills",
+      "label": "Skills",
+      "component": "Skills"
+    },
+    {
+      "id": "timeline",
+      "label": "Experience",
+      "component": "Timeline"
+    },
+    {
+      "id": "contact",
+      "label": "Contact",
+      "component": "Contact"
+    }
+  ],
+  "brandName": "June Lin Portfolio",
+  "skipLinkText": "Skip to Content",
+  "footerTagline": "June Lin"
+}

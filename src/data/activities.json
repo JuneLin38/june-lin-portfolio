@@ -1,0 +1,32 @@
+[
+  {
+    "id": "fifa-2023",
+    "role": "F&B Concession Volunteer",
+    "org": "FIFA Women's World Cup 2023",
+    "duration": "Jun 2023 — Aug 2023",
+    "location": "Brisbane, Australia",
+    "bullets": [
+      "Supported operations across concession stands, including brand protection and commercial affiliate compliance."
+    ]
+  },
+  {
+    "id": "180dc-2022",
+    "role": "Consultant",
+    "org": "180 Degrees Consulting, UQ",
+    "duration": "Aug 2022 — Nov 2022",
+    "location": "Brisbane, Australia",
+    "bullets": [
+      "Advised non-profits and social enterprises on improving services and organisational effectiveness."
+    ]
+  },
+  {
+    "id": "adventure-2021",
+    "role": "Startup AdVenture",
+    "org": "UQ Ventures / Accelerating Asia",
+    "duration": "Nov 2021 — Dec 2021",
+    "location": "Singapore",
+    "bullets": [
+      "Optimised customer order workflows with a Singaporean startup's operations team."
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+.monogram {
+  container-type: size;
+  display: flex;
+  align-items: flex-end;
+  color: #FFFFFF;
+  background:
+    repeating-linear-gradient(to bottom, transparent 0 9.6%, rgba(255, 255, 255, 0.16) 9.6% 10%),
+    linear-gradient(150deg, #3730A3 0%, #2B4A86 48%, #134E4A 100%);
+}
+
+.monogram span {
+  font-family: var(--font-heading);
+  font-size: 62cqw;
+  font-weight: 800;
+  letter-spacing: -0.06em;
+  line-height: 0.8;
+  padding: 0 0 9cqw 7cqw;
+}
+
+.monogram.navbar-avatar {
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(150deg, #3730A3, #134E4A);
+}
+
+.monogram.navbar-avatar span {
+  font-size: 40cqw;
+  line-height: 1;
+  padding: 0 0.06em 0 0;
+}

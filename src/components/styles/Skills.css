@@ -1,0 +1,111 @@
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.skills-card {
+  padding: 24px;
+  background-color: var(--card-bg);
+  backdrop-filter: var(--backdrop-filter);
+  -webkit-backdrop-filter: var(--backdrop-filter);
+  border: var(--card-border);
+  box-shadow: var(--card-shadow);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: transform 0.35s var(--ease-out-expo), background-color 0.35s var(--ease-out-expo),
+    border-color 0.35s var(--ease-out-expo), box-shadow 0.35s var(--ease-out-expo);
+}
+
+@media (hover: hover) {
+  .skills-card:hover {
+    background-color: var(--card-bg-hover);
+    border-color: rgba(var(--accent-color-rgb), 0.35);
+    transform: scale(1.01) translateY(-3px);
+    box-shadow: var(--card-shadow-hover);
+  }
+}
+
+.skills-card:active {
+  transform: scale(0.985) translateY(0);
+  transition: transform 80ms var(--ease-apple-active), background-color 80ms var(--ease-apple-active);
+}
+
+.skills-category {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid var(--divider-color);
+  padding-bottom: 10px;
+}
+
+.skills-category h3 {
+  font-size: var(--font-size-base);
+}
+
+.skills-category-icon {
+  color: var(--accent-color);
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.skill-tag {
+  font-family: 'Fira Code', SFMono-Regular, Consolas, monospace;
+  font-size: var(--font-size-3xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-secondary);
+  background-color: rgba(100, 110, 120, 0.05);
+  backdrop-filter: var(--backdrop-filter);
+  -webkit-backdrop-filter: var(--backdrop-filter);
+  border: var(--card-border);
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  transition: transform 0.2s var(--ease-out-expo), background-color 0.2s var(--ease-out-expo),
+    border-color 0.2s var(--ease-out-expo), color 0.2s var(--ease-out-expo);
+}
+
+[data-theme="dark"] .skill-tag {
+  background-color: rgba(20, 24, 33, 0.45);
+}
+
+@media (hover: hover) {
+  .skill-tag:hover {
+    background-color: rgba(100, 110, 120, 0.12);
+    border-color: rgba(var(--accent-color-rgb), 0.3);
+    color: var(--text-primary);
+  }
+}
+
+@media (hover: hover) {
+  [data-theme="dark"] .skill-tag:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.2);
+  }
+}
+
+@media (max-width: 1023px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .skills-grid {
+    gap: 28px;
+  }
+}
