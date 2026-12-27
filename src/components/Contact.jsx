@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Mail, Check, MapPin, Calendar } from 'lucide';
+import { Mail, Check, MapPin } from 'lucide';
 import MorphIcon from './MorphIcon';
 import Github from './icons/Github';
 import Linkedin from './icons/Linkedin';
@@ -67,13 +67,6 @@ function Contact({ id, index }) {
                     <span className="contact-slot-tag">{contact.locLabel}</span>
                   </div>
                   <span className="contact-metadata-text">{personalData.location}</span>
-                </div>
-                <div className="contact-metadata-slot">
-                  <div className="contact-slot-header">
-                    <MorphIcon icon={Calendar} size={14} className="contact-metadata-icon" />
-                    <span className="contact-slot-tag">{contact.availLabel}</span>
-                  </div>
-                  <span className="contact-metadata-text">{personalData.availabilityDetail}</span>
                 </div>
               </div>
             </div>

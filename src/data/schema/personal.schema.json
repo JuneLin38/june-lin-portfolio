@@ -12,7 +12,6 @@
     "email",
     "location",
     "availability",
-    "availabilityDetail",
     "bioParagraphs",
     "socialLinks",
     "currently",
@@ -37,7 +36,6 @@
     },
     "location": { "type": "string", "minLength": 1 },
     "availability": { "type": "string", "minLength": 1 },
-    "availabilityDetail": { "type": "string", "minLength": 1 },
     "bioParagraphs": {
       "type": "array",
       "minItems": 1,

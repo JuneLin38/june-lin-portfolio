@@ -81,7 +81,6 @@
         "terminalLabel",
         "terminalStatement",
         "locLabel",
-        "availLabel",
         "emailBannerHeader",
         "githubLabel",
         "linkedinLabel"
@@ -94,7 +93,6 @@
         "terminalLabel": { "type": "string", "minLength": 1 },
         "terminalStatement": { "type": "string", "minLength": 1 },
         "locLabel": { "type": "string", "minLength": 1 },
-        "availLabel": { "type": "string", "minLength": 1 },
         "emailBannerHeader": { "type": "string", "minLength": 1 },
         "githubLabel": { "type": "string", "minLength": 1 },
         "linkedinLabel": { "type": "string", "minLength": 1 }
