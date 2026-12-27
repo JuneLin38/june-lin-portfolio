@@ -13,7 +13,7 @@
       "title": { "type": "string", "minLength": 1 },
       "icon": {
         "type": "string",
-        "enum": ["terminal", "cpu", "eye", "sliders", "shield", "git-branch"],
+        "enum": ["terminal", "cpu", "eye", "sliders", "shield", "git-branch", "users"],
         "description": "Must match a key in the ICONS map in Skills.jsx. Adding a new icon means adding it in both places."
       },
       "skills": {

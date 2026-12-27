@@ -48,6 +48,19 @@
     ]
   },
   {
+    "id": "soft-skills",
+    "title": "Soft Skills",
+    "icon": "users",
+    "skills": [
+      "Client communication",
+      "Stakeholder management",
+      "Managing multiple projects",
+      "Cross-cultural teamwork",
+      "Pitching & presenting",
+      "Fast learner"
+    ]
+  },
+  {
     "id": "credentials",
     "title": "Credentials & Languages",
     "icon": "git-branch",

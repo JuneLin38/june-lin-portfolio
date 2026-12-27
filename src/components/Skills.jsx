@@ -12,6 +12,8 @@ import {
   Gauge,
   Lock,
   Workflow,
+  Users,
+  MessageCircle,
 } from 'lucide';
 import MorphIcon from './MorphIcon';
 import SectionHeader from './SectionHeader';
@@ -29,6 +31,7 @@ const CATEGORY_ICONS = {
   sliders: { primary: Sliders, hover: Gauge },
   shield: { primary: ShieldCheck, hover: Lock },
   'git-branch': { primary: GitBranch, hover: Workflow },
+  users: { primary: Users, hover: MessageCircle },
 };
 
 function SkillCard({ category, cardIndex }) {
