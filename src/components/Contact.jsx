@@ -10,6 +10,32 @@ import './styles/Contact.css';
 /** Assembled from parts in personal.json rather than stored as one literal string. */
 const EMAIL = `${personalData.email.user}@${personalData.email.domain}`;
 
+/** One contact detail. Every slot shares this markup so they always line up. */
+function ContactSlot({ icon, label, value, href, external = false, onClick }) {
+  const content = (
+    <>
+      <span className="contact-slot-header">
+        {icon}
+        <span className="contact-slot-tag">{label}</span>
+      </span>
+      <span className="contact-slot-value">{value}</span>
+    </>
+  );
+
+  if (!href) return <div className="contact-slot">{content}</div>;
+
+  return (
+    <a
+      href={href}
+      className="contact-slot contact-slot--link"
+      onClick={onClick}
+      {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+    >
+      {content}
+    </a>
+  );
+}
+
 function Contact({ id, index }) {
   const { contact } = sectionsData;
   const [copied, setCopied] = useState(false);
@@ -54,69 +80,38 @@ function Contact({ id, index }) {
         </div>
 
         <div className="contact-terminal-content">
-          <div className="contact-terminal-grid">
-            {/* Left column: inquiry terminal */}
-            <div className="contact-info-panel">
-              <span className="contact-terminal-label">{contact.terminalLabel}</span>
-              <h3 className="contact-terminal-statement">{contact.terminalStatement}</h3>
+          <span className="contact-terminal-label">{contact.terminalLabel}</span>
+          <h3 className="contact-terminal-statement">{contact.terminalStatement}</h3>
 
-              <div className="contact-metadata-slots">
-                <div className="contact-metadata-slot">
-                  <div className="contact-slot-header">
-                    <MorphIcon icon={MapPin} size={14} className="contact-metadata-icon" />
-                    <span className="contact-slot-tag">{contact.locLabel}</span>
-                  </div>
-                  <span className="contact-metadata-text">{personalData.location}</span>
-                </div>
-              </div>
-            </div>
-
-            {/* Right column: interactive channels */}
-            <div className="contact-channels-panel">
-              <a
-                href={`mailto:${EMAIL}`}
-                className="email-glass-banner"
-                onClick={handleEmailClick}
-              >
-                <div className="email-banner-header">
-                  <MorphIcon icon={copied ? Check : Mail} size={14} />
-                  <span>{copied ? 'Copied to clipboard!' : contact.emailBannerHeader}</span>
-                </div>
-                <div className="email-banner-address">{EMAIL}</div>
-              </a>
-
-              <div className="social-glass-grid">
-                {personalData.socialLinks.github ? (
-                <a
-                  href={personalData.socialLinks.github}
-                  className="social-glass-item"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <div className="social-glass-icon">
-                    <Github size={20} />
-                  </div>
-                  <div className="social-glass-info">
-                    <span className="social-glass-name">{contact.githubLabel}</span>
-                  </div>
-                </a>
-                ) : null}
-
-                <a
-                  href={personalData.socialLinks.linkedin}
-                  className="social-glass-item"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <div className="social-glass-icon">
-                    <Linkedin size={20} />
-                  </div>
-                  <div className="social-glass-info">
-                    <span className="social-glass-name">{contact.linkedinLabel}</span>
-                  </div>
-                </a>
-              </div>
-            </div>
+          <div className="contact-slots">
+            <ContactSlot
+              icon={<MorphIcon icon={MapPin} size={16} />}
+              label={contact.locLabel}
+              value={personalData.location}
+            />
+            <ContactSlot
+              icon={<MorphIcon icon={copied ? Check : Mail} size={16} />}
+              label={copied ? contact.emailCopiedLabel : contact.emailLabel}
+              value={EMAIL}
+              href={`mailto:${EMAIL}`}
+              onClick={handleEmailClick}
+            />
+            <ContactSlot
+              icon={<Linkedin size={16} />}
+              label={contact.linkedinLabel}
+              value={personalData.name}
+              href={personalData.socialLinks.linkedin}
+              external
+            />
+            {personalData.socialLinks.github ? (
+              <ContactSlot
+                icon={<Github size={16} />}
+                label={contact.githubLabel}
+                value={personalData.name}
+                href={personalData.socialLinks.github}
+                external
+              />
+            ) : null}
           </div>
         </div>
       </div>

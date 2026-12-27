@@ -33,9 +33,10 @@
     "terminalLabel": "// Get in Touch",
     "terminalStatement": "Let's talk",
     "locLabel": "CURRENT LOCATION //",
-    "emailBannerHeader": "EMAIL",
-    "githubLabel": "GitHub",
-    "linkedinLabel": "LinkedIn"
+    "emailLabel": "EMAIL //",
+    "emailCopiedLabel": "COPIED TO CLIPBOARD",
+    "githubLabel": "GITHUB //",
+    "linkedinLabel": "LINKEDIN //"
   },
   "error": {
     "title": "Something went wrong.",
