@@ -2,7 +2,7 @@
   "$schema": "./schema/personal.schema.json",
   "name": "June Lin",
   "initials": "JL",
-  "title": "Finance & Data Consultant",
+  "title": "Consultant at PwC",
   "resumeUrl": "./assets/June-Lin-Resume.pdf",
   "email": {
     "user": "june0509",
