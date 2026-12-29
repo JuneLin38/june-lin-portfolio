@@ -59,7 +59,7 @@
 }
 
 .contact-terminal-content {
-  padding: 40px;
+  padding: 32px 24px;
 }
 
 .contact-terminal-label {
@@ -157,21 +157,23 @@
 }
 
 @media (max-width: 800px) {
-  .contact-terminal-content {
-    padding: 32px 24px;
-  }
-
   .contact-terminal-statement {
     font-size: var(--font-size-lg);
     margin-bottom: 24px;
   }
 }
 
-@media (max-width: 480px) {
-  .contact-terminal-content {
-    padding: 24px 16px;
+@media (max-width: 768px) {
+  .contact-terminal-header {
+    padding-inline: 18px;
   }
 
+  .contact-terminal-content {
+    padding: 24px 18px;
+  }
+}
+
+@media (max-width: 480px) {
   .contact-slot {
     padding: 16px;
   }

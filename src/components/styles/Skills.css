@@ -98,6 +98,10 @@
 }
 
 @media (max-width: 768px) {
+  .skills-card {
+    padding: 18px;
+  }
+
   .skills-grid {
     grid-template-columns: 1fr;
     gap: 16px;

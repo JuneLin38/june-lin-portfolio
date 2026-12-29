@@ -7,8 +7,6 @@
   flex-direction: column;
   gap: 20px;
   width: 100%;
-  max-width: 1080px;
-  margin: 0 auto;
 }
 
 .project-row-card {
@@ -111,6 +109,7 @@
 }
 
 .project-description {
+  max-width: 760px;
   font-size: var(--font-size-xs);
   line-height: 1.55;
   color: var(--text-secondary);

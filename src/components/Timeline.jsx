@@ -73,13 +73,17 @@ function TimelineItem({ entry, entryIndex, isEducation }) {
       </div>
 
       <div className="timeline-node">
-        <h4 className="timeline-role">{entry.role}</h4>
+        <h4 className="timeline-role">{entry.role.replace(' / ', '\u00a0/ ')}</h4>
         <div className="timeline-org">{entry.org}</div>
-        <ul className="timeline-bullets">
-          {entry.bullets.map((bullet) => (
-            <li key={bullet.slice(0, 48)}>{bullet}</li>
-          ))}
-        </ul>
+        {entry.bullets.length === 1 ? (
+          <p className="timeline-summary">{entry.bullets[0]}</p>
+        ) : (
+          <ul className="timeline-bullets">
+            {entry.bullets.map((bullet) => (
+              <li key={bullet.slice(0, 48)}>{bullet}</li>
+            ))}
+          </ul>
+        )}
       </div>
     </div>
   );

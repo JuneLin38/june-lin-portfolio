@@ -307,7 +307,6 @@ p, li {
 /* Style for Left Border Category Header */
 h2.section-title {
   position: relative;
-  padding-left: 16px;
   margin-bottom: 8px;
   font-weight: 800;
   letter-spacing: -0.035em;
@@ -317,7 +316,7 @@ h2.section-title {
 h2.section-title::before {
   content: '';
   position: absolute;
-  left: 0;
+  left: -14px; /* Hangs in the margin so the title lines up with the text around it */
   top: 6px;
   bottom: 6px;
   width: 4px;
