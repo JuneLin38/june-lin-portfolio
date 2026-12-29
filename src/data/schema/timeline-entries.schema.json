@@ -19,6 +19,11 @@
         "pattern": "^\\./assets/logos/.+\\.webp$",
         "description": "Optional institution/company logo image asset."
       },
+      "logoDark": {
+        "type": "string",
+        "pattern": "^\\./assets/logos/.+\\.webp$",
+        "description": "Optional version of the logo shown in dark mode instead of `logo`."
+      },
       "logoInvertDark": {
         "type": "boolean",
         "description": "Optional flag to invert dark monochrome logos to white in dark mode."

@@ -23,6 +23,7 @@ Photos must be WebP. Put a JPG or PNG in `public/assets/` and run `npm run optim
 
 - Large portrait (3:4): in `sections.json`, under `about`, add `"profileImage": "./assets/portrait.webp"` and `"profileImageAlt": "..."`.
 - Small round photo in the menu: in `personal.json`, add `"photo": "./assets/avatar.webp"`.
+- Company or university logo: put a transparent WebP in `public/assets/logos/`, then add `"logo": "./assets/logos/name.webp"` to the entry in `experience.json`, `education.json` or `activities.json`. Add `"logoDark"` with a second file if the logo is hard to see in dark mode.
 - Project photo: in `projects.json`, add `"image": "./assets/name.webp"` to the card. It replaces the drawing.
 
 Until then the site shows a "JL" monogram.

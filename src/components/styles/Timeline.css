@@ -75,6 +75,12 @@
   transition: filter 0.3s ease, transform 0.3s var(--ease-apple-spring);
 }
 
+/* Logos with their own dark-mode version swap with the theme */
+[data-theme="dark"] .timeline-logo--light-only,
+:root:not([data-theme="dark"]) .timeline-logo--dark-only {
+  display: none;
+}
+
 /* Invert dark monochrome logos to pure crisp white in dark theme */
 [data-theme="dark"] .timeline-logo--invert-dark {
   filter: brightness(0) invert(1);
@@ -274,7 +280,7 @@
 
   .timeline-logo {
     height: 36px;
-    max-width: 150px;
+    max-width: 120px;
   }
 
   .timeline-time-info {

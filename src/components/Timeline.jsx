@@ -43,12 +43,22 @@ function TimelineItem({ entry, entryIndex, isEducation }) {
           <div className="timeline-logo-anchor">
             <img
               src={entry.logo}
-              alt={entry.org}
-              className={`timeline-logo ${entry.logoInvertDark ? 'timeline-logo--invert-dark' : ''}`}
+              alt=""
+              className={`timeline-logo ${entry.logoDark ? 'timeline-logo--light-only' : ''} ${entry.logoInvertDark ? 'timeline-logo--invert-dark' : ''}`}
               height="46"
               loading="lazy"
               decoding="async"
             />
+            {entry.logoDark ? (
+              <img
+                src={entry.logoDark}
+                alt=""
+                className="timeline-logo timeline-logo--dark-only"
+                height="46"
+                loading="lazy"
+                decoding="async"
+              />
+            ) : null}
           </div>
         ) : null}
         <div className="timeline-time-info">

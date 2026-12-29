@@ -5,6 +5,8 @@
     "org": "PricewaterhouseCoopers (PwC)",
     "duration": "Jul 2024 — Present",
     "location": "Brisbane, Australia",
+    "logo": "./assets/logos/pwc.webp",
+    "logoDark": "./assets/logos/pwc-dark.webp",
     "bullets": [
       "Deliver data and technology projects: end-to-end Alteryx ETL workflows for 5+ clients, plus the configuration, implementation and client onboarding of an automated reporting platform.",
       "Build AI-integrated workflows for the internal team to accelerate technical research, analysis and deliverable preparation.",
@@ -18,6 +20,8 @@
     "org": "Findex",
     "duration": "Oct 2023 — Mar 2024",
     "location": "Gold Coast, Australia",
+    "logo": "./assets/logos/findex.webp",
+    "logoDark": "./assets/logos/findex-dark.webp",
     "bullets": [
       "Executed financial audit procedures, including transaction testing, working paper preparation and documentation of findings in line with auditing standards."
     ]
@@ -38,6 +42,7 @@
     "org": "Giftpack Inc.",
     "duration": "Dec 2021 — Feb 2023",
     "location": "Taipei, Taiwan | San Francisco, USA",
+    "logo": "./assets/logos/giftpack.webp",
     "bullets": [
       "Lifted cold email performance by 30% through pipeline development, campaign optimisation and client database analysis.",
       "Represented the company at CES 2022 and 2023 (Las Vegas) and Computex Taipei 2022, pitching products to industry partners.",

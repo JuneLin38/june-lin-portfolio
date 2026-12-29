@@ -119,12 +119,12 @@ const assetReferences = [
   ...data['projects.json']
     .filter((project) => project.video)
     .map((project) => ['projects.json', project.video]),
-  ...data['experience.json']
-    .filter((item) => item.logo)
-    .map((item) => ['experience.json', item.logo]),
-  ...data['education.json']
-    .filter((item) => item.logo)
-    .map((item) => ['education.json', item.logo]),
+  ...['experience.json', 'education.json', 'activities.json'].flatMap((file) =>
+    data[file]
+      .flatMap((item) => [item.logo, item.logoDark])
+      .filter(Boolean)
+      .map((logo) => [file, logo]),
+  ),
 ];
 
 const getFiles = async (dir, prefix = '') => {

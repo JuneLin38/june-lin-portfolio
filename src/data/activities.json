@@ -5,6 +5,8 @@
     "org": "FIFA Women's World Cup 2023",
     "duration": "Jun 2023 — Aug 2023",
     "location": "Brisbane, Australia",
+    "logo": "./assets/logos/fifa.webp",
+    "logoInvertDark": true,
     "bullets": [
       "Supported operations across concession stands, including brand protection and commercial affiliate compliance."
     ]
@@ -15,6 +17,8 @@
     "org": "180 Degrees Consulting, UQ",
     "duration": "Aug 2022 — Nov 2022",
     "location": "Brisbane, Australia",
+    "logo": "./assets/logos/180dc.webp",
+    "logoDark": "./assets/logos/180dc-dark.webp",
     "bullets": [
       "Advised non-profits and social enterprises on improving services and organisational effectiveness."
     ]
@@ -25,6 +29,8 @@
     "org": "UQ Ventures / Accelerating Asia",
     "duration": "Nov 2021 — Dec 2021",
     "location": "Singapore",
+    "logo": "./assets/logos/accelerating-asia.webp",
+    "logoInvertDark": true,
     "bullets": [
       "Optimised customer order workflows with a Singaporean startup's operations team."
     ]

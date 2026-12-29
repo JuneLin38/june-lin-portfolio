@@ -5,6 +5,8 @@
     "org": "The University of Queensland",
     "duration": "Completed Dec 2023",
     "location": "Brisbane, Australia",
+    "logo": "./assets/logos/uq.webp",
+    "logoDark": "./assets/logos/uq-dark.webp",
     "bullets": [
       "GPA 6.25/7. Dean's Honour Roll (top 10% of the program).",
       "International High Achievers Scholarship (A$10,000).",
