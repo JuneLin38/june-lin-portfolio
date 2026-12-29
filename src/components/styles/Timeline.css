@@ -48,21 +48,20 @@
   align-items: flex-start;
   text-align: left;
   gap: 8px;
-  padding-top: 0;
+  /* Flush with the card, a solid logo looks taller than its faint rounded edge. */
+  padding-top: 4px;
 }
 
 .timeline-logo-anchor {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: flex-start;
   background: transparent;
   border: none;
   box-shadow: none;
   padding: 0;
   margin: 0;
-  min-height: 34px;
   width: 90px;
-  transition: transform 0.3s var(--ease-apple-spring);
 }
 
 .timeline-logo {
@@ -70,7 +69,7 @@
   width: 100%;
   height: auto;
   background: transparent;
-  transition: filter 0.3s ease, transform 0.3s var(--ease-apple-spring);
+  transition: filter 0.3s ease;
 }
 
 /* Logos with their own dark-mode version swap with the theme */
@@ -82,12 +81,6 @@
 /* Invert dark monochrome logos to pure crisp white in dark theme */
 [data-theme="dark"] .timeline-logo--invert-dark {
   filter: brightness(0) invert(1);
-}
-
-@media (hover: hover) {
-  .timeline-item:hover .timeline-logo-anchor {
-    transform: scale(1.06) translateY(-1px);
-  }
 }
 
 .timeline-time-info {
@@ -150,7 +143,7 @@
 .timeline-node-badge {
   position: relative;
   z-index: 2;
-  margin-top: 5px; /* Centred on the 34px logo row */
+  margin-top: 5px; /* Sits beside the logo */
   width: 24px;
   height: 24px;
   border-radius: 50%;
@@ -278,6 +271,7 @@
   }
 
   .timeline-logo-anchor {
+    align-items: center;
     min-height: 28px;
     width: 80px;
     flex-shrink: 0;
