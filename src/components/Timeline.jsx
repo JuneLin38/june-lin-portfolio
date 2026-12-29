@@ -45,7 +45,6 @@ function TimelineItem({ entry, entryIndex, isEducation }) {
               src={entry.logo}
               alt=""
               className={`timeline-logo ${entry.logoDark ? 'timeline-logo--light-only' : ''} ${entry.logoInvertDark ? 'timeline-logo--invert-dark' : ''}`}
-              height="34"
               loading="lazy"
               decoding="async"
             />
@@ -54,7 +53,6 @@ function TimelineItem({ entry, entryIndex, isEducation }) {
                 src={entry.logoDark}
                 alt=""
                 className="timeline-logo timeline-logo--dark-only"
-                height="34"
                 loading="lazy"
                 decoding="async"
               />

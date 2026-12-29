@@ -61,16 +61,15 @@
   box-shadow: none;
   padding: 0;
   margin: 0;
-  height: 34px;
-  width: auto;
+  min-height: 34px;
+  width: 90px;
   transition: transform 0.3s var(--ease-apple-spring);
 }
 
 .timeline-logo {
-  height: 34px;
-  width: auto;
-  max-width: 140px;
-  object-fit: contain;
+  /* Same width for every logo; height follows its own proportions. */
+  width: 100%;
+  height: auto;
   background: transparent;
   transition: filter 0.3s ease, transform 0.3s var(--ease-apple-spring);
 }
@@ -152,7 +151,7 @@
 .timeline-node-badge {
   position: relative;
   z-index: 2;
-  margin-top: 5px; /* Aligned vertically with 34px logo center line */
+  margin-top: 5px; /* Centred on the 34px logo row */
   width: 24px;
   height: 24px;
   border-radius: 50%;
@@ -275,12 +274,9 @@
   }
 
   .timeline-logo-anchor {
-    height: 28px;
-  }
-
-  .timeline-logo {
-    height: 28px;
-    max-width: 96px;
+    min-height: 28px;
+    width: 80px;
+    flex-shrink: 0;
   }
 
   .timeline-time-info {
