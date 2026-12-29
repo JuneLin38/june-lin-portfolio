@@ -289,7 +289,6 @@ p {
 }
 
 p, li {
-  text-wrap: pretty;
 }
 
 /* Engineering-style prefix section labels */
@@ -330,7 +329,6 @@ h2.section-title::before {
   color: var(--text-secondary);
   margin-top: 12px;
   line-height: 1.65;
-  max-width: 680px; /* Optimal reading measure (~75 chars) */
 }
 
 /* One owner for the gap under a heading block. The subtitle used to carry its

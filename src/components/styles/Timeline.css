@@ -231,12 +231,10 @@
   display: flex;
   flex-direction: column;
   gap: 8px;
-  max-width: 760px; /* Comfortable line length inside the wide card */
 }
 
 /* A single statement is a sentence, not a list: no marker, no indent. */
 .timeline-summary {
-  max-width: 760px;
   font-size: var(--font-size-sm);
   color: var(--text-secondary);
   line-height: 1.6;
