@@ -1,142 +1,94 @@
-/* --- Desktop Sidebar Layout (1024px and wider) --- */
+/* --- Desktop Top Bar (1024px and wider) --- */
 @media (min-width: 1024px) {
   .navbar {
     position: fixed;
-    top: 0;
-    left: 0;
-    bottom: 0;
-    transform: none;
-    width: 280px;
-    height: 100vh;
-    height: 100dvh;
-    border-radius: 0;
-    background-color: var(--nav-bg);
+    inset: 0 0 auto;
+    height: 72px;
+    /* Lines the bar's content up with the 1240px page column. */
+    padding: 0 max(24px, calc((100% - 1240px) / 2 + 24px));
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 24px;
+    /* Page text scrolls underneath, so this needs more cover than the cards. */
+    background-color: color-mix(in srgb, var(--bg-canvas) 94%, transparent);
     backdrop-filter: var(--backdrop-filter);
     -webkit-backdrop-filter: var(--backdrop-filter);
-    border-right: var(--card-border);
-    border-top: none;
-    border-left: none;
-    border-bottom: none;
-    box-shadow: none;
-    padding: 48px 24px 32px 24px;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    gap: 32px;
+    border-bottom: var(--card-border);
     z-index: 1000;
-    overflow-y: auto;
-    overscroll-behavior: contain;
+    transition: box-shadow 0.25s var(--ease-out-expo);
   }
 
-  /* Profile Area in Sidebar */
+  .navbar.scrolled {
+    box-shadow: var(--shadow-elevated);
+  }
+
   .navbar-profile {
     display: flex;
-    flex-direction: column;
     align-items: center;
-    text-align: center;
-    width: 100%;
-    margin-bottom: 16px;
+    gap: 12px;
   }
 
   .navbar-avatar {
-    width: 100px;
-    height: 100px;
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
     border-radius: 50%;
     object-fit: cover;
-    border: 2px solid var(--divider-color);
-    margin-bottom: 16px;
     background-color: var(--code-bg);
   }
 
   .navbar-name {
-    font-family: var(--font-heading);
-    font-size: var(--font-size-md);
-    font-weight: 700;
-    color: var(--text-primary);
-    margin-bottom: 4px;
+    font-size: var(--font-size-base);
+    line-height: 1.2;
     letter-spacing: -0.02em;
+    white-space: nowrap;
   }
 
-  .navbar-subtitle {
-    font-size: var(--font-size-sm);
-    color: var(--text-secondary);
-    font-weight: 500;
-  }
-
-  /* Menu Layout in Sidebar */
-  .navbar-container {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-    padding: 0;
-    height: auto;
-  }
-
-  /* Hide brand logo on desktop sidebar */
+  /* The avatar and name already identify the site here. */
   .navbar-brand {
     display: none;
   }
 
-  .navbar-desktop-nav {
-    display: block;
-    width: 100%;
-  }
-
   .navbar-menu {
     display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 8px;
-    width: 100%;
+    gap: 4px;
     list-style: none;
   }
 
   .navbar-link {
-    font-size: var(--font-size-base);
+    display: flex;
+    align-items: center;
+    height: 44px;
+    padding: 0 16px;
+    font-size: var(--font-size-sm);
     font-weight: 600;
     color: var(--text-secondary);
     text-decoration: none;
-    padding: 12px 20px;
+    border: 1px solid transparent;
     border-radius: var(--radius-md);
-    width: 100%;
-    display: flex;
-    justify-content: flex-start;
-    align-items: center;
-    transition: color 0.25s var(--ease-out-expo), background-color 0.25s var(--ease-out-expo),
-      transform 0.25s var(--ease-out-expo), box-shadow 0.25s var(--ease-out-expo);
-    height: auto;
   }
 
   @media (hover: hover) {
     .navbar-link:hover {
       color: var(--text-primary);
       background-color: var(--card-bg-hover);
-      transform: scale(1.005) translateY(-2px);
-      box-shadow: var(--shadow-glass);
     }
   }
 
-  /* Active Capsule shape background */
   .navbar-link.active {
     color: var(--text-primary);
     background-color: rgba(100, 110, 120, 0.12);
     border: var(--card-border);
-    box-shadow: var(--shadow-glass);
   }
 
-  /* Hide desktop theme toggle and hamburger on desktop */
+  /* The sliding switch replaces the round button and hamburger. */
   .navbar-actions {
     display: none;
   }
 
-  /* Sliding Theme Toggler at bottom of Sidebar */
   .navbar-footer-toggle {
-    margin-top: auto;
-    display: flex;
-    justify-content: center;
-    width: 100%;
-    padding-top: 24px;
-    border-top: 1px solid var(--divider-color);
+    justify-self: end;
   }
 
   .theme-slider-container {

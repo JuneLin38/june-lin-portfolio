@@ -240,28 +240,18 @@ section {
   scroll-margin-top: 100px; /* Mobile scroll spacing */
 }
 
-/* Desktop Left Sidebar Layout Adjustments */
+/* Desktop Layout Adjustments */
 @media (min-width: 1024px) {
-  .app-wrapper {
-    padding-left: 280px; /* Room for the left sidebar */
-  }
-  
   .container {
-    /* 1240 + the 280px sidebar puts the outer layout at 1520px. At 1340 it was
-       1620px, past the 1200–1440 range a full-width layout normally sits in:
-       the sidebar already supplies the left gutter, so a content column sized
-       as if it were centred on its own reads as sprawl. */
     max-width: 1240px;
   }
-  
+
   main {
-    margin: 48px auto; /* Centered in the right scrollable region */
     gap: 96px; /* Vertical gap between stacked sections */
-    width: 100%;
   }
 
   section {
-    scroll-margin-top: 48px; /* Desktop scroll spacing matching margin-top */
+    scroll-margin-top: 104px; /* Clears the 72px top bar */
   }
 }
 
@@ -539,8 +529,6 @@ a, button {
 
 /* .container's margin shorthand outranks the bare `main` rule, so the space
    for the fixed top bar has to be set at matching specificity. */
-@media (max-width: 1023px) {
-  main.container {
-    margin-top: 96px;
-  }
+main.container {
+  margin-top: 96px;
 }

@@ -148,7 +148,7 @@
 }
 
 /* Below this the boxes are too narrow to sit side by side, so they stack. */
-@media (max-width: 1240px) {
+@media (max-width: 960px) {
   .contact-slots {
     grid-template-columns: 1fr;
     grid-auto-flow: row;

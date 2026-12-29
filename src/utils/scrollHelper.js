@@ -1,6 +1,6 @@
 const DESKTOP_BREAKPOINT = 1024;
 const NAV_OFFSET_MOBILE = 90;
-const NAV_OFFSET_DESKTOP = 40;
+const NAV_OFFSET_DESKTOP = 104;
 
 /** Smooth unless the user asked for reduced motion. */
 const scrollBehavior = () =>

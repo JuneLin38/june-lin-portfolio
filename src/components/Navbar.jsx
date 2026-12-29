@@ -127,7 +127,7 @@ function Navbar({ theme, toggleTheme }) {
         ref={navRef}
         className={`navbar ${scrolled ? 'scrolled' : ''} ${mobileMenuOpen ? 'mobile-open' : ''}`}
       >
-        {/* Desktop sidebar profile area */}
+        {/* Desktop name and photo */}
         <div className="navbar-profile">
           {personalData.photo ? (
             <img
@@ -205,7 +205,7 @@ function Navbar({ theme, toggleTheme }) {
           </div>
         </div>
 
-        {/* Sliding theme switch, visible in the desktop sidebar */}
+        {/* Sliding theme switch, visible in the desktop bar */}
         <div className="navbar-footer-toggle">
           <button
             type="button"
