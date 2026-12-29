@@ -45,6 +45,7 @@
     "duration": "Dec 2021 — Feb 2023",
     "location": "Taipei, Taiwan | San Francisco, USA",
     "logo": "./assets/logos/giftpack.webp",
+    "logoDark": "./assets/logos/giftpack-dark.webp",
     "bullets": [
       "Lifted cold email performance by 30% through pipeline development, campaign optimisation and client database analysis.",
       "Represented the company at CES 2022 and 2023 (Las Vegas) and Computex Taipei 2022, pitching products to industry partners.",
