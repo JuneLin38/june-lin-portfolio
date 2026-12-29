@@ -32,6 +32,8 @@
     "org": "Arabon Accountants",
     "duration": "Oct 2022 — Jun 2023",
     "location": "Brisbane, Australia",
+    "logo": "./assets/logos/arabon.webp",
+    "logoDark": "./assets/logos/arabon-dark.webp",
     "bullets": [
       "Managed bookkeeping and BAS reconciliations in Xero, and reconciled SMSF accounts in Class."
     ]
